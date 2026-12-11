@@ -15,5 +15,5 @@ jobs:
       - name: React ${{ matrix.react }}
         run: npm i --no-save react@${{ matrix.react }} react-dom@${{ matrix.react }} @types/react@${{ matrix.react }} @types/react-dom@${{ matrix.react }}
       - run: npm run typecheck
-      - run: npm test
       - run: npm run build
+      - run: npm test

@@ -1,6 +1,6 @@
 {
   "name": "react-bd-routing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React input for Bangladesh bank routing numbers: validates nine digits as you type, names the bank, branch and district, and catches a stored bank name that doesn't match.",
   "keywords": [
     "react",
@@ -43,7 +43,7 @@
     "build": "tsc -p tsconfig.build.json",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
   },
   "peerDependencies": {
     "react": "^18.2.0 || ^19.0.0"
@@ -56,6 +56,7 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.15",
+    "@types/node": "^22.20.8",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "jsdom": "^25.0.1",

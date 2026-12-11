@@ -90,7 +90,7 @@ const { status, result } = useRoutingCheck(digits, { bankName });
 
 ## Tests
 
-`npm test` runs 14 tests (Vitest + Testing Library). They cover typing and pasting, the real dataset (a valid number, a bank-name mismatch, an unknown prefix), custom checkers, checker failure, stale results, controlled mode and the accessibility wiring. CI runs them on React 18 and 19.
+`npm test` runs 15 tests (Vitest + Testing Library). They cover typing and pasting, the real dataset (a valid number, a bank-name mismatch, an unknown prefix), custom checkers, checker failure, stale results, controlled mode, the accessibility wiring, and that the built files load in plain Node ESM. CI runs them on React 18 and 19.
 
 ## License
 

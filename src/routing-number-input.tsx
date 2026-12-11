@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type InputHTMLAttributes, type ReactNode } from "react";
-import { normalizeRouting, type RoutingCheck, type RoutingChecker } from "./check";
-import { useRoutingCheck, type RoutingState, type RoutingStatus } from "./use-routing-check";
+import { normalizeRouting, type RoutingCheck, type RoutingChecker } from "./check.js";
+import { useRoutingCheck, type RoutingState, type RoutingStatus } from "./use-routing-check.js";
 
 type NativeInputProps = Omit<
   InputHTMLAttributes<HTMLInputElement>,

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { defaultChecker, type RoutingCheck, type RoutingChecker } from "./check";
+import { defaultChecker, type RoutingCheck, type RoutingChecker } from "./check.js";
 
 /**
  * - `incomplete`: fewer than nine digits, nothing to check yet
