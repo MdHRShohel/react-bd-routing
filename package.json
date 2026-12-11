@@ -1,0 +1,67 @@
+{
+  "name": "react-bd-routing",
+  "version": "0.1.0",
+  "description": "React input for Bangladesh bank routing numbers: validates nine digits as you type, names the bank, branch and district, and catches a stored bank name that doesn't match.",
+  "keywords": [
+    "react",
+    "bangladesh",
+    "bank",
+    "routing-number",
+    "beftn",
+    "input",
+    "form",
+    "validation",
+    "payroll"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Md. Habibur Rahman Shohel",
+    "url": "https://github.com/MdHRShohel"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MdHRShohel/react-bd-routing.git"
+  },
+  "homepage": "https://github.com/MdHRShohel/react-bd-routing#readme",
+  "bugs": "https://github.com/MdHRShohel/react-bd-routing/issues",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "bd-bank-routing": "^0.1.3"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^25.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
